@@ -1,5 +1,5 @@
-[build]
-builder = "nixpacks"
+[phases.build]
+cmds = ["pip install -r requirements.txt"]
 
-[deploy]
-startCommand = "python grocery_bot.py"
+[start]
+cmd = "python grocery_bot.py"
